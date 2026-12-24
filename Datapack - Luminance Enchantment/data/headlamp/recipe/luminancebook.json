@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#/#",
+    ".B.",
+    "GgG"
+  ],
+  "key": {
+    "#": "minecraft:glow_ink_sac",
+    "/": "minecraft:torch",
+    ".": "minecraft:glowstone_dust",
+    "B": "minecraft:book",
+    "G": "minecraft:glow_berries",
+    "g": "minecraft:glowstone"
+  },
+  "result": {
+    "id": "minecraft:enchanted_book",
+    "components": {
+      "minecraft:stored_enchantments": {
+        "headlamp:headlamp": 1
+      },
+      "custom_model_data": {
+        "strings": [
+          "luminance"
+        ]
+      }
+    }
+  }
+}

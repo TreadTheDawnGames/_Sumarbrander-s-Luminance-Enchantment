@@ -1,0 +1,11 @@
+{
+  "pack": {
+    "min_format":88.0,
+    "max_format":107.1,
+    "description": [
+      {
+        "text": "Resource pack for Luminance Enchantment"
+      }
+    ]
+  }
+}

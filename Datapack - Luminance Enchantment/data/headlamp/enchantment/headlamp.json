@@ -1,0 +1,109 @@
+{
+  "description": { "text": "Luminance" },
+  "supported_items": 
+    [
+        "minecraft:chainmail_helmet",
+        "minecraft:copper_helmet",
+        "minecraft:diamond_helmet",
+        "minecraft:golden_helmet",
+        "minecraft:iron_helmet",
+        "minecraft:leather_helmet",
+        "minecraft:netherite_helmet",
+        "minecraft:turtle_helmet",
+
+        "minecraft:copper_pickaxe",
+        "minecraft:diamond_pickaxe",
+        "minecraft:golden_pickaxe",
+        "minecraft:iron_pickaxe",
+        "minecraft:netherite_pickaxe",
+        "minecraft:stone_pickaxe",
+        "minecraft:wooden_pickaxe",
+
+        "minecraft:copper_axe",
+        "minecraft:diamond_axe",
+        "minecraft:golden_axe",
+        "minecraft:iron_axe",
+        "minecraft:netherite_axe",
+        "minecraft:stone_axe",
+        "minecraft:wooden_axe",
+
+        "minecraft:copper_hoe",
+        "minecraft:diamond_hoe",
+        "minecraft:golden_hoe",
+        "minecraft:iron_hoe",
+        "minecraft:netherite_hoe",
+        "minecraft:stone_hoe",
+        "minecraft:wooden_hoe",
+
+        "minecraft:copper_shovel",
+        "minecraft:diamond_shovel",
+        "minecraft:golden_shovel",
+        "minecraft:iron_shovel",
+        "minecraft:netherite_shovel",
+        "minecraft:stone_shovel",
+        "minecraft:wooden_shovel",
+
+        "minecraft:copper_sword",
+        "minecraft:diamond_sword",
+        "minecraft:golden_sword",
+        "minecraft:iron_sword",
+        "minecraft:netherite_sword",
+        "minecraft:stone_sword",
+        "minecraft:wooden_sword",
+
+        "minecraft:shield"
+  ],
+  
+  "weight": 2,
+  "max_level": 3,
+  "min_cost": { "base": 15, "per_level_above_first": 10 },
+  "max_cost": { "base": 50, "per_level_above_first": 10 },
+  "anvil_cost": 4,
+  "slots": ["hand", "head"],
+  "effects": {
+    "minecraft:tick": [
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "headlamp:spawnlight_1"
+        },
+        "requirements": {
+          "condition": "minecraft:value_check",
+          "value": {
+            "type": "minecraft:enchantment_level",
+            "amount": { "type": "minecraft:linear", "base": 1, "per_level_above_first": 1 }
+          },
+          "range": { "min": 1, "max": 1 }
+        }
+      },
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "headlamp:spawnlight_2"
+        },
+        "requirements": {
+          "condition": "minecraft:value_check",
+          "value": {
+            "type": "minecraft:enchantment_level",
+            "amount": { "type": "minecraft:linear", "base": 1, "per_level_above_first": 1 }
+          },
+          "range": { "min": 2, "max": 2 }
+        }
+      },
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "headlamp:spawnlight_3"
+        },
+        "requirements": {
+          "condition": "minecraft:value_check",
+          "value": {
+            "type": "minecraft:enchantment_level",
+            "amount": { "type": "minecraft:linear", "base": 1, "per_level_above_first": 1 }
+          },
+          "range": { "min": 3, "max": 3 }
+        }
+      }
+    ]
+  }
+}

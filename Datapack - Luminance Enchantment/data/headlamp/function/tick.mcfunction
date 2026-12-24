@@ -1,0 +1,1 @@
+# execute as @e[type=player,scores={headlampDeaths=1..}] run function headlamp:clear_lights_at_death

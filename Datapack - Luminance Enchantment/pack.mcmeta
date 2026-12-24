@@ -1,0 +1,12 @@
+{
+    "pack": {
+        "pack_format": 107,
+        "description": "Cast light with an enchantment!",
+        "min_format": 107,
+        "max_format": 999,
+        "supported_formats": {
+            "min_inclusive": 84,
+            "max_inclusive": 999
+        }
+    }
+}

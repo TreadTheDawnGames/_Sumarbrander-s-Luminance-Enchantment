@@ -1,0 +1,1 @@
+execute at @s run fill ~-10 ~-10 ~-10 ~10 ~10 ~10 minecraft:air replace minecraft:light

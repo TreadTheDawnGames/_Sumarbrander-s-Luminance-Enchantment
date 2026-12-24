@@ -1,0 +1,2 @@
+scoreboard objectives add headlampRespawnTime custom:time_since_death
+scoreboard objectives add currLightScore dummy
