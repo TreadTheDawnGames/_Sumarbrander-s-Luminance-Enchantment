@@ -24,7 +24,7 @@ Craft the enchanted book with this recipe:<br>
 This recipe will give you Luminance I, which can be applied to any tool, shield, or helmet to cast dim light out to 5 blocks. Combining books in an anvil to get higher levels of Luminance, up to a maximum of III, with each level casting more light than the previous. If it is on multiple pieces of equipment, the highest brightness will shine.
 
 ### Compatibility
-This pack is built for Minecraft 26.2.
+This pack is built for Minecraft 26.2.<br>
 This pack is intended for use with klei_wright's Matcha Flavoured Minecraft.
 
 ### Known issues
